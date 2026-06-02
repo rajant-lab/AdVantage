@@ -1,0 +1,6 @@
+{
+  "name": "Ads Measurement and Delivery Engine",
+  "description": "An interactive ads measurement, delivery simulation, and attribution engine dashboard designed for ad-tech presentations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
